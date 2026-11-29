@@ -58,6 +58,12 @@ dauer_von_produktionsseite = true
 # Zusätze ohne eigenes Kürzel (unten) werden großgeschrieben und auf so viele Zeichen gekürzt
 unbekannter_zusatz_max_zeichen = 8
 
+# Vorstellungen, die im Kölender durchgestrichen (abgesagt) sind:
+#   "markieren" = bleiben im Kalender, Titel beginnt mit [ABGESAGT]
+#   "weglassen" = verschwinden aus dem Kalender
+abgesagte_termine = "markieren"
+abgesagt_text = "ABGESAGT"
+
 
 [notiz]
 # Was in der Notiz des Termins steht (true = ja, false = nein)
