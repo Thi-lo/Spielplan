@@ -1,10 +1,16 @@
 #!/usr/bin/env python3
 """
-Spielplan-in-ical.py  -  Version 6 (Stand 31.10.2026)
+Spielplan-in-ical.py  -  Version 7 (Stand 28.11.2026)
 
 Schauspiel Köln: Vorstellungen als iCal-Feed, gesteuert über einstellungen.toml.
 
 Versionsverlauf
+  7  Abgesagte Vorstellungen: Im Kölender werden sie nur durchgestrichen. Das Skript
+     erkennt Durchstreichung im HTML (<s>, <del>, Stil line-through, Klassen wie
+     "cancelled") und Texte wie "abgesagt". Einstellung abgesagte_termine:
+     "markieren" (Titel mit [ABGESAGT], Hinweis in der Notiz) oder "weglassen".
+     Mit --debug gibt das Protokoll eine Markup-Übersicht aus, um die tatsächliche
+     Kennzeichnung auf der Seite zu finden.
   6  Fehlerbehebung: Termine im Kölender werden zuverlässiger erkannt (Datum und
      Uhrzeit dürfen im HTML in mehrere Teile zerlegt sein; alternativ Tagesüberschrift
      plus Uhrzeit). Wird nichts gefunden, gibt das Protokoll einen Auszug der
@@ -62,7 +68,8 @@ except ModuleNotFoundError:      # Python < 3.11
     tomllib = None
 
 # ----------------------------------------------------------------------
-VERSION = "6"
+VERSION = "7"
+DEBUG = False
 BASE = "https://www.schauspiel.koeln"
 CALENDAR_URL = BASE + "/kalender"
 TZ = ZoneInfo("Europe/Berlin")
@@ -93,6 +100,8 @@ DEFAULTS = {
         "standarddauer_minuten": 120,
         "dauer_von_produktionsseite": True,
         "unbekannter_zusatz_max_zeichen": 8,
+        "abgesagte_termine": "markieren",
+        "abgesagt_text": "ABGESAGT",
     },
     "notiz": {"zusatz": True, "hinweis": True, "dauer": True, "pause": True},
     "kuerzel": {
@@ -171,29 +180,33 @@ BLOCK_TAGS = ["div", "li", "p", "ul", "ol", "h1", "h2", "h3", "h4", "h5", "h6",
               "section", "article", "header", "footer", "main", "table", "tr",
               "td", "th", "dl", "dt", "dd", "figure", "figcaption", "blockquote"]
 SEP = "\u2063"    # unsichtbares Trennzeichen als Ersatz für <br>
+CANCEL_CLASS_RE = re.compile(
+    r"cancel|abgesagt|entf[aä]ll|ausgefallen|strike|line-through|deleted|storno", re.I)
+CANCEL_TOKEN_RE = re.compile(
+    r"^(abgesagt|entfällt|entfaellt|fällt aus|faellt aus|ausgefallen|storniert|cancell?ed)\b", re.I)
 TIME_ONLY_RE = re.compile(r"^(\d{1,2})[.:](\d{2})\s*Uhr$")
 HEADING_PARTS_RE = re.compile(r"^[^\W\d_]+,\s*(\d{1,2})\.(\d{1,2})\.(\d{2,4})$")
 
 
 def iter_tokens(html):
-    """Textstücke der Seite als Liste von (text, href). Text, der im HTML in
-    mehrere Teile zerlegt ist (z. B. <time>Datum</time> <span>Uhrzeit</span>),
+    """Textstücke der Seite als Liste von (text, href, knoten). Text, der im HTML
+    in mehrere Teile zerlegt ist (z. B. <time>Datum</time> <span>Uhrzeit</span>),
     wird zu einem Stück verbunden, solange er im selben Block und im selben
-    Link steht."""
+    Link steht. 'knoten' ist der erste Textknoten des Stücks."""
     soup = BeautifulSoup(html, "html.parser")
     for t in soup(["script", "style", "noscript"]):
         t.decompose()
     for br in soup.find_all("br"):
         br.replace_with(SEP)
 
-    tokens, key, parts, href = [], None, [], None
+    tokens, key, parts, href, first = [], None, [], None, None
     for s in soup.find_all(string=True):
         if isinstance(s, Comment):
             continue
         raw = str(s)
         if raw == SEP:
             if parts:
-                tokens.append((" ".join(parts), href))
+                tokens.append((" ".join(parts), href, first))
             parts, key = [], None
             continue
         text = " ".join(raw.split())
@@ -203,23 +216,45 @@ def iter_tokens(html):
         k = (id(s.find_parent(BLOCK_TAGS)), id(a) if a else None)
         if k != key:
             if parts:
-                tokens.append((" ".join(parts), href))
-            parts, key = [], k
+                tokens.append((" ".join(parts), href, first))
+            parts, key, first = [], k, s
             href = a.get("href") if a else None
         parts.append(text)
     if parts:
-        tokens.append((" ".join(parts), href))
+        tokens.append((" ".join(parts), href, first))
     return tokens
 
 
 def token_sample(html, n=60):
     """Auszug der gelesenen Textstücke rund um die erste Uhrzeit (zur Fehlersuche)."""
     toks = iter_tokens(html)
-    idx = next((i for i, (t, _) in enumerate(toks)
+    idx = next((i for i, (t, _, _) in enumerate(toks)
                 if re.search(r"\d{1,2}[.:]\d{2}\s*Uhr", t)), 0)
     first = max(0, idx - 4)
     return [f"{i:4} {'[Link] ' if h else ''}{t[:90]}"
-            for i, (t, h) in enumerate(toks[first:first + n], first)]
+            for i, (t, h, _) in enumerate(toks[first:first + n], first)]
+
+
+def struck_reason(el):
+    """Grund, warum ein Termin-Element als durchgestrichen/abgesagt gilt (sonst "")."""
+    for node in [el, *el.find_all(True)]:
+        if node.name in ("s", "del", "strike") and node.get_text(strip=True):
+            return f"Tag <{node.name}>"
+        if "line-through" in (node.get("style") or "").lower():
+            return "Stil line-through"
+        classes = " ".join(node.get("class") or [])
+        if CANCEL_CLASS_RE.search(classes):
+            return f"Klasse '{classes}'"
+    return ""
+
+
+def markup_names(el):
+    """Alle Tag- und Klassennamen innerhalb eines Termin-Elements (für die Fehlersuche)."""
+    names = set()
+    for node in [el, *el.find_all(True)]:
+        names.add("<" + node.name + ">")
+        names.update("." + c for c in (node.get("class") or []))
+    return names
 
 
 def parse_listing(html):
@@ -228,7 +263,7 @@ def parse_listing(html):
     Die Zeit steht als "Saturday, 31 October 2026 19.30 Uhr"; fehlt diese Zeile,
     dienen die Tagesüberschrift ("Samstag, 31.10.26") und eine Zeile "19.30 Uhr"."""
     events, cur, closed, heading = [], None, True, None
-    for text, href in iter_tokens(html):
+    for text, href, node in iter_tokens(html):
         if text.startswith(STOP_TEXTS):
             break
 
@@ -249,7 +284,7 @@ def parse_listing(html):
                 start = None
         if start:
             cur = {"start": start, "tags": [rest] if rest else [], "title_parts": [],
-                   "href": None, "notes": [], "status": ""}
+                   "href": None, "notes": [], "status": "", "node": node, "cancel": ""}
             events.append(cur)
             closed = False
             continue
@@ -269,6 +304,9 @@ def parse_listing(html):
             else:                    # Ticket-/Shop-Link = Ende dieses Termins
                 closed = True
             continue
+        if len(text) <= 40 and CANCEL_TOKEN_RE.match(text):
+            cur["cancel"] = cur["cancel"] or f"Text '{text}'"
+            continue
         if STATUS_RE.match(text):
             cur["status"] = text
         elif cur["href"] is None:
@@ -281,10 +319,14 @@ def parse_listing(html):
         if not e["href"] or not e["title_parts"]:
             continue
         url = urljoin(BASE, e["href"]).split("#")[0].split("?")[0]
+        node = e["node"]
+        container = node.find_parent("li") or node.find_parent(BLOCK_TAGS)
+        reason = e["cancel"] or (struck_reason(container) if container else "")
         result.append({
             "start": e["start"], "tags": e["tags"], "title": " ".join(e["title_parts"]),
             "url": url, "notes": e["notes"], "status": e["status"],
             "venue": "", "duration": None, "pause": "",
+            "struck": reason, "markup": markup_names(container) if container else set(),
         })
     return result
 
@@ -370,6 +412,26 @@ def keep(e, a, now):
     return True
 
 
+def print_markup_overview(events):
+    """Seltene Tag-/Klassennamen im Termin-Aufbau samt Terminen ausgeben.
+    Zeigt, woran z. B. durchgestrichene Termine im HTML hängen."""
+    total = len(events)
+    counts = {}
+    for e in events:
+        for name in e["markup"]:
+            counts.setdefault(name, []).append(e)
+    rare = {n: es for n, es in counts.items() if len(es) <= max(3, total // 20)}
+    print(f"Markup-Übersicht: {total} Termine, {len(counts)} verschiedene Tag-/Klassennamen, "
+          f"{len(rare)} davon selten:")
+    for name, es in sorted(rare.items(), key=lambda kv: (len(kv[1]), kv[0]))[:30]:
+        who = "; ".join(f"{e['start']:%d.%m. %H:%M} {e['title'][:25]}" for e in es[:3])
+        print(f"  {name:32} {len(es)}x  {who}")
+    flagged = [e for e in events if e["struck"]]
+    print(f"Als abgesagt/durchgestrichen erkannt: {len(flagged)}")
+    for e in flagged:
+        print(f"  {e['start']:%d.%m.%Y %H:%M} {e['title']}  ({e['struck']})")
+
+
 def collect(cfg):
     """Termine laden, filtern und mit Dauer versehen."""
     a = cfg["auswahl"]
@@ -413,6 +475,8 @@ def collect(cfg):
             print(line)
         raise SystemExit("Keine Termine gefunden - Datei bleibt unverändert.")
 
+    if DEBUG:
+        print_markup_overview(list(found.values()))
     events = [e for e in found.values() if keep(e, a, now)]
 
     if cfg["termin"]["dauer_von_produktionsseite"]:
@@ -464,6 +528,8 @@ def kuerzel_for(tag, cfg):
 
 def make_title(e, cfg):
     kz = "".join(f"[{k}]" for k in (kuerzel_for(t, cfg) for t in e["tags"]) if k)
+    if e.get("struck"):
+        kz = f"[{cfg['termin']['abgesagt_text']}]" + kz
     try:
         s = cfg["termin"]["titel_format"].format(
             kuerzel=kz, titel=e["title"], zusatz=", ".join(e["tags"]))
@@ -476,6 +542,8 @@ def make_title(e, cfg):
 def make_description(e, cfg):
     n = cfg["notiz"]
     lines = []
+    if e.get("struck"):
+        lines.append(f"{cfg['termin']['abgesagt_text'].capitalize()} (laut Kölender)")
     if n["zusatz"] and e["tags"]:
         lines.append("Zusatz: " + ", ".join(e["tags"]))
     if n["hinweis"]:
@@ -494,8 +562,13 @@ def build_ics(listing, cfg, old=None):
     now = datetime.now(TZ)
     old = old or {}
     default_dur = timedelta(minutes=int(cfg["termin"]["standarddauer_minuten"]))
+    mode = str(cfg["termin"]["abgesagte_termine"]).strip().casefold()
+    if mode not in ("markieren", "weglassen"):
+        raise SystemExit('abgesagte_termine: erlaubt sind "markieren" oder "weglassen".')
     events = {}
     for e in listing:
+        if e.get("struck") and mode == "weglassen":
+            continue
         uid = hashlib.sha1(f"{e['url']}{e['start'].isoformat()}".encode()).hexdigest() + UID_SUFFIX
         events[uid] = {
             "title": make_title(e, cfg), "url": e["url"], "start": e["start"],
@@ -683,6 +756,7 @@ if __name__ == "__main__":
                     help="verfügbare Spielstätten anzeigen und beenden")
     ap.add_argument("--debug", action="store_true", help="alle gefundenen Termine ausgeben")
     args = ap.parse_args()
+    DEBUG = args.debug
 
     if args.spielstaetten:
         for name in sorted(venue_ids()):
@@ -699,7 +773,8 @@ if __name__ == "__main__":
             for e in listing:
                 print(f"{e['start']:%d.%m.%Y %H:%M} | {','.join(e['tags']) or '-':14} | "
                       f"{e['title'][:40]:40} | dauer={e['duration']} | "
-                      f"hinweis={' / '.join(e['notes'])[:50]}")
+                      f"hinweis={' / '.join(e['notes'])[:50]}"
+                      + (f" | ABGESAGT ({e['struck']})" if e["struck"] else ""))
         old = read_ics(args.out)
         ics, events = build_ics(listing, cfg, old)
         os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
