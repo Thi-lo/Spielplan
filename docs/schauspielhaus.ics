@@ -484,13 +484,104 @@ DESCRIPTION:Eine Komödie über das Trauerspiel im Eigentum | Silvestervor
 URL:https://www.schauspiel.koeln/produktion/in-bester-lage
 END:VEVENT
 BEGIN:VEVENT
+UID:ecf66501bab11954b70e9f660830ca15eaa8eb1d@schauspiel-koeln-ical
+DTSTAMP:20261201T232211Z
+DTSTART:20270102T183000Z
+DTEND:20270102T201500Z
+SUMMARY:Tag und Nacht
+DESCRIPTION:Dauer: 1 h 45 min\nkeine Pause
+URL:https://www.schauspiel.koeln/produktion/tag-und-nacht
+END:VEVENT
+BEGIN:VEVENT
+UID:cb7b5bcac22912e85c2c6e6725975ad20a311243@schauspiel-koeln-ical
+DTSTAMP:20261201T232211Z
+DTSTART:20270103T170000Z
+DTEND:20270103T184000Z
+SUMMARY:Die Deutsche Bahn AG
+DESCRIPTION:17.30 Uhr Einführung\nDauer: 1 h 40 min\nkeine Pause
+URL:https://www.schauspiel.koeln/produktion/die-deutsche-bahn-ag
+END:VEVENT
+BEGIN:VEVENT
+UID:11ef568f290b5e12cb66028be4645cdfc73cf8a2@schauspiel-koeln-ical
+DTSTAMP:20261201T232211Z
+DTSTART:20270110T170000Z
+DTEND:20270110T185000Z
+SUMMARY:Kaspar
+DESCRIPTION:Dauer: 1 h 50 min\nkeine Pause
+URL:https://www.schauspiel.koeln/produktion/kaspar
+END:VEVENT
+BEGIN:VEVENT
+UID:c833fa5dd7c513410e79e588377c1e92087119ca@schauspiel-koeln-ical
+DTSTAMP:20261201T232211Z
+DTSTART:20270114T183000Z
+DTEND:20270114T202000Z
+SUMMARY:In bester Lage
+DESCRIPTION:19 Uhr Einführung\nDauer: 1 h 50 min\nkeine Pause
+URL:https://www.schauspiel.koeln/produktion/in-bester-lage
+END:VEVENT
+BEGIN:VEVENT
+UID:e21d3776fd16ea77e820fc875248eb973ef12356@schauspiel-koeln-ical
+DTSTAMP:20261201T232211Z
+DTSTART:20270116T183000Z
+DTEND:20270116T201500Z
+SUMMARY:Tag und Nacht
+DESCRIPTION:19 Uhr Einführung\nDauer: 1 h 45 min\nkeine Pause
+URL:https://www.schauspiel.koeln/produktion/tag-und-nacht
+END:VEVENT
+BEGIN:VEVENT
+UID:df82cd876c1d84a5c852810fc7c46ab3e2f730d5@schauspiel-koeln-ical
+DTSTAMP:20261201T232211Z
+DTSTART:20270117T140000Z
+DTEND:20270117T160000Z
+SUMMARY:Pinocchio
+DESCRIPTION:Pop-Opera für Groß und Klein
+URL:https://www.schauspiel.koeln/produktion/pinocchio
+END:VEVENT
+BEGIN:VEVENT
+UID:08167fe73c2369212e4a1ffa94ada09d213dab1f@schauspiel-koeln-ical
+DTSTAMP:20261201T232211Z
+DTSTART:20270118T093000Z
+DTEND:20270118T113000Z
+SUMMARY:Pinocchio
+DESCRIPTION:Pop-Opera für Groß und Klein
+URL:https://www.schauspiel.koeln/produktion/pinocchio
+END:VEVENT
+BEGIN:VEVENT
+UID:93bafca9f146bd2b8cac7e6272659391c5b4ef1a@schauspiel-koeln-ical
+DTSTAMP:20261201T232211Z
+DTSTART:20270119T183000Z
+DTEND:20270119T202000Z
+SUMMARY:Kaspar
+DESCRIPTION:Dauer: 1 h 50 min\nkeine Pause
+URL:https://www.schauspiel.koeln/produktion/kaspar
+END:VEVENT
+BEGIN:VEVENT
+UID:8903fd2352309cdca1acef458467faabd651976a@schauspiel-koeln-ical
+DTSTAMP:20261201T232211Z
+DTSTART:20270124T180000Z
+DTEND:20270124T195000Z
+SUMMARY:In bester Lage
+DESCRIPTION:Eine Komödie über das Trauerspiel im Eigentum\nDauer: 1 h 50
+  min\nkeine Pause
+URL:https://www.schauspiel.koeln/produktion/in-bester-lage
+END:VEVENT
+BEGIN:VEVENT
 UID:f5eb8b84c07fecff67ae78365a2c0a779152ab18@schauspiel-koeln-ical
 DTSTAMP:20261020T094528Z
 DTSTART:20270129T183000Z
 DTEND:20270129T203000Z
 SUMMARY:[PREM] Antigone
-DESCRIPTION:Zusatz: Premiere
+DESCRIPTION:Zusatz: Premiere\n19 Uhr Einführung
 URL:https://www.schauspiel.koeln/produktion/antigone
+END:VEVENT
+BEGIN:VEVENT
+UID:8e6acf4db79cd1249b423066c13037e279f9497a@schauspiel-koeln-ical
+DTSTAMP:20261201T232211Z
+DTSTART:20270130T183000Z
+DTEND:20270130T201000Z
+SUMMARY:Die Deutsche Bahn AG
+DESCRIPTION:Dauer: 1 h 40 min\nkeine Pause
+URL:https://www.schauspiel.koeln/produktion/die-deutsche-bahn-ag
 END:VEVENT
 BEGIN:VEVENT
 UID:78021e66e8502969f950b18661a993b464416c23@schauspiel-koeln-ical

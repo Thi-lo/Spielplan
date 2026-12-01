@@ -2,6 +2,21 @@
 
 Neueste Einträge stehen oben.
 
+## 02.12.2026 – 10 neu, 0 nicht mehr enthalten, 0 geändert
+
+**Neu**
+
+- [Tag und Nacht](https://www.schauspiel.koeln/produktion/tag-und-nacht): Sa 02.01.2027, 19:30 Uhr
+- [Die Deutsche Bahn AG](https://www.schauspiel.koeln/produktion/die-deutsche-bahn-ag): So 03.01.2027, 18:00 Uhr
+- [Kaspar](https://www.schauspiel.koeln/produktion/kaspar): So 10.01.2027, 18:00 Uhr
+- [In bester Lage](https://www.schauspiel.koeln/produktion/in-bester-lage): Do 14.01.2027, 19:30 Uhr
+- [Tag und Nacht](https://www.schauspiel.koeln/produktion/tag-und-nacht): Sa 16.01.2027, 19:30 Uhr
+- [Pinocchio](https://www.schauspiel.koeln/produktion/pinocchio): So 17.01.2027, 15:00 Uhr
+- [Pinocchio](https://www.schauspiel.koeln/produktion/pinocchio): Mo 18.01.2027, 10:30 Uhr
+- [Kaspar](https://www.schauspiel.koeln/produktion/kaspar): Di 19.01.2027, 19:30 Uhr
+- [In bester Lage](https://www.schauspiel.koeln/produktion/in-bester-lage): So 24.01.2027, 19:00 Uhr
+- [Die Deutsche Bahn AG](https://www.schauspiel.koeln/produktion/die-deutsche-bahn-ag): Sa 30.01.2027, 19:30 Uhr
+
 ## 22.11.2026 – 0 neu, 1 nicht mehr enthalten, 0 geändert
 
 **Nicht mehr enthalten (abgesagt oder verschoben)**
