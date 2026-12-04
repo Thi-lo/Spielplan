@@ -520,6 +520,15 @@ DESCRIPTION:19 Uhr Einführung\nDauer: 1 h 50 min\nkeine Pause
 URL:https://www.schauspiel.koeln/produktion/in-bester-lage
 END:VEVENT
 BEGIN:VEVENT
+UID:206f80b6bfd946359be4af0f7574efab69776edf@schauspiel-koeln-ical
+DTSTAMP:20261204T054037Z
+DTSTART:20270115T183000Z
+DTEND:20270115T202000Z
+SUMMARY:Kaspar
+DESCRIPTION:19 Uhr Einführung\nDauer: 1 h 50 min\nkeine Pause
+URL:https://www.schauspiel.koeln/produktion/kaspar
+END:VEVENT
+BEGIN:VEVENT
 UID:e21d3776fd16ea77e820fc875248eb973ef12356@schauspiel-koeln-ical
 DTSTAMP:20261201T232211Z
 DTSTART:20270116T183000Z
@@ -556,6 +565,16 @@ DESCRIPTION:Dauer: 1 h 50 min\nkeine Pause
 URL:https://www.schauspiel.koeln/produktion/kaspar
 END:VEVENT
 BEGIN:VEVENT
+UID:4b54d1643f452e271b273cea9e10feb875aa3bcd@schauspiel-koeln-ical
+DTSTAMP:20261204T054037Z
+DTSTART:20270123T183000Z
+DTEND:20270123T200000Z
+SUMMARY:[WA] Fräulein Else
+DESCRIPTION:Zusatz: Wiederaufnahme\nwith English Surtitles | 19 Uhr Einfü
+ hrung\nDauer: 1 h 30 min\nkeine Pause
+URL:https://www.schauspiel.koeln/produktion/fraeulein-else
+END:VEVENT
+BEGIN:VEVENT
 UID:8903fd2352309cdca1acef458467faabd651976a@schauspiel-koeln-ical
 DTSTAMP:20261201T232211Z
 DTSTART:20270124T180000Z
@@ -589,9 +608,8 @@ DTSTAMP:20261020T094528Z
 DTSTART:20270131T170000Z
 DTEND:20270131T183000Z
 SUMMARY:Baby\, Don't give up
-DESCRIPTION:mit Dolmetschung in deutsche Gebärdensprache (Anmeldung: dive
- rsity@schauspiel.koeln) | #10 mit Matthias Brandt\nDauer: 1 h 30 min\nkei
- ne Pause
+DESCRIPTION:mit Dolmetschung in deutsche Gebärdensprache | #10 mit Matthi
+ as Brandt\nDauer: 1 h 30 min\nkeine Pause
 URL:https://www.schauspiel.koeln/produktion/baby-dont-give
 END:VEVENT
 BEGIN:VEVENT

@@ -2,6 +2,13 @@
 
 Neueste Einträge stehen oben.
 
+## 04.12.2026 – 2 neu, 0 nicht mehr enthalten, 0 geändert
+
+**Neu**
+
+- [Kaspar](https://www.schauspiel.koeln/produktion/kaspar): Fr 15.01.2027, 19:30 Uhr
+- [\[WA\] Fräulein Else](https://www.schauspiel.koeln/produktion/fraeulein-else): Sa 23.01.2027, 19:30 Uhr
+
 ## 02.12.2026 – 10 neu, 0 nicht mehr enthalten, 0 geändert
 
 **Neu**
