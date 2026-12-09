@@ -2,6 +2,12 @@
 
 Neueste Einträge stehen oben.
 
+## 09.12.2026 – 0 neu, 1 nicht mehr enthalten, 0 geändert
+
+**Nicht mehr enthalten (abgesagt oder verschoben)**
+
+- [Vergeltung](https://www.schauspiel.koeln/produktion/vergeltung): Mi 09.12.2026, 19:30 Uhr
+
 ## 04.12.2026 – 2 neu, 0 nicht mehr enthalten, 0 geändert
 
 **Neu**

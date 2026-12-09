@@ -277,16 +277,6 @@ DESCRIPTION:Eine Komödie über das Trauerspiel im Eigentum | 19 Uhr Einf
 URL:https://www.schauspiel.koeln/produktion/in-bester-lage
 END:VEVENT
 BEGIN:VEVENT
-UID:bc19025071eba3b87646c4794b7662c2535f7951@schauspiel-koeln-ical
-DTSTAMP:20261029T111341Z
-DTSTART:20261209T183000Z
-DTEND:20261209T202000Z
-SUMMARY:Vergeltung
-DESCRIPTION:Ein Live-Hörspiel mit sechs Bildern | Nur noch wenige Vorstel
- lungen!\nDauer: 1 h 50 min\nkeine Pause
-URL:https://www.schauspiel.koeln/produktion/vergeltung
-END:VEVENT
-BEGIN:VEVENT
 UID:6358351a21b1416550fe34eedfdd9668396362d1@schauspiel-koeln-ical
 DTSTAMP:20261029T111341Z
 DTSTART:20261210T183000Z
