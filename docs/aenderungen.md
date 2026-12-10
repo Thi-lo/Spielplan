@@ -2,6 +2,12 @@
 
 Neueste Einträge stehen oben.
 
+## 10.12.2026 – 0 neu, 1 nicht mehr enthalten, 0 geändert
+
+**Nicht mehr enthalten (abgesagt oder verschoben)**
+
+- [Kaspar](https://www.schauspiel.koeln/produktion/kaspar): Do 10.12.2026, 19:30 Uhr
+
 ## 09.12.2026 – 0 neu, 1 nicht mehr enthalten, 0 geändert
 
 **Nicht mehr enthalten (abgesagt oder verschoben)**

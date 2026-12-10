@@ -277,15 +277,6 @@ DESCRIPTION:Eine Komödie über das Trauerspiel im Eigentum | 19 Uhr Einf
 URL:https://www.schauspiel.koeln/produktion/in-bester-lage
 END:VEVENT
 BEGIN:VEVENT
-UID:6358351a21b1416550fe34eedfdd9668396362d1@schauspiel-koeln-ical
-DTSTAMP:20261029T111341Z
-DTSTART:20261210T183000Z
-DTEND:20261210T202000Z
-SUMMARY:Kaspar
-DESCRIPTION:19 Uhr Einführung\nDauer: 1 h 50 min\nkeine Pause
-URL:https://www.schauspiel.koeln/produktion/kaspar
-END:VEVENT
-BEGIN:VEVENT
 UID:a0b4ec162b81fbe0cdb4d4d449019f216ccb342a@schauspiel-koeln-ical
 DTSTAMP:20261029T111341Z
 DTSTART:20261211T183000Z
