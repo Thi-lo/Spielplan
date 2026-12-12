@@ -2,6 +2,12 @@
 
 Neueste Einträge stehen oben.
 
+## 12.12.2026 – 0 neu, 1 nicht mehr enthalten, 0 geändert
+
+**Nicht mehr enthalten (abgesagt oder verschoben)**
+
+- [Tag und Nacht](https://www.schauspiel.koeln/produktion/tag-und-nacht): Sa 12.12.2026, 19:30 Uhr
+
 ## 10.12.2026 – 0 neu, 1 nicht mehr enthalten, 0 geändert
 
 **Nicht mehr enthalten (abgesagt oder verschoben)**

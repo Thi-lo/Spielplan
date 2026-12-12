@@ -287,15 +287,6 @@ DESCRIPTION:suitable for non-German-speakers | Zum letzten Mal\nDauer: 1 h
 URL:https://www.schauspiel.koeln/produktion/imagine
 END:VEVENT
 BEGIN:VEVENT
-UID:1d48012b96b94c9f41bb77a4adb194f8a78e1fe2@schauspiel-koeln-ical
-DTSTAMP:20261029T111341Z
-DTSTART:20261212T183000Z
-DTEND:20261212T201500Z
-SUMMARY:Tag und Nacht
-DESCRIPTION:Dauer: 1 h 45 min\nkeine Pause
-URL:https://www.schauspiel.koeln/produktion/tag-und-nacht
-END:VEVENT
-BEGIN:VEVENT
 UID:6897b5da527db08d41c8d6535e7a573196286b9b@schauspiel-koeln-ical
 DTSTAMP:20261031T161259Z
 DTSTART:20261213T160000Z
