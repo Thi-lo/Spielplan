@@ -310,7 +310,7 @@ DTSTAMP:20261031T161259Z
 DTSTART:20261215T093000Z
 DTEND:20261215T113000Z
 SUMMARY:Pinocchio
-DESCRIPTION:Pop-Opera für Groß und Klein | Schulvorstellung
+DESCRIPTION:Schulvorstellung
 URL:https://www.schauspiel.koeln/produktion/pinocchio
 END:VEVENT
 BEGIN:VEVENT
@@ -328,8 +328,7 @@ DTSTAMP:20261029T111341Z
 DTSTART:20261216T183000Z
 DTEND:20261216T201000Z
 SUMMARY:Die Deutsche Bahn AG
-DESCRIPTION:Ein tragisch komischer Bühnenessay | 19 Uhr Einführung\nDaue
- r: 1 h 40 min\nkeine Pause
+DESCRIPTION:19 Uhr Einführung\nDauer: 1 h 40 min\nkeine Pause
 URL:https://www.schauspiel.koeln/produktion/die-deutsche-bahn-ag
 END:VEVENT
 BEGIN:VEVENT
@@ -358,8 +357,8 @@ DTSTAMP:20261031T161259Z
 DTSTART:20261220T100000Z
 DTEND:20261220T120000Z
 SUMMARY:Pinocchio
-DESCRIPTION:Pop-Opera für Groß und Klein | 15.30 Uhr Einführung mit Tas
- tführung (Anmeldung: diversity@schauspiel.koeln)
+DESCRIPTION:15.30 Uhr Einführung mit Tastführung (Anmeldung: diversity@s
+ chauspiel.koeln)
 URL:https://www.schauspiel.koeln/produktion/pinocchio
 END:VEVENT
 BEGIN:VEVENT
@@ -368,8 +367,8 @@ DTSTAMP:20261031T161259Z
 DTSTART:20261220T160000Z
 DTEND:20261220T180000Z
 SUMMARY:Pinocchio
-DESCRIPTION:mit Audiodeskription | Pop-Opera für Groß und Klein | 15.30 
- Uhr Einführung mit Tastführung (Anmeldung: diversity@schauspiel.koeln)
+DESCRIPTION:mit Audiodeskription | 15.30 Uhr Einführung mit Tastführung 
+ (Anmeldung: diversity@schauspiel.koeln)
 URL:https://www.schauspiel.koeln/produktion/pinocchio
 END:VEVENT
 BEGIN:VEVENT
@@ -378,7 +377,7 @@ DTSTAMP:20261031T161259Z
 DTSTART:20261221T093000Z
 DTEND:20261221T113000Z
 SUMMARY:Pinocchio
-DESCRIPTION:Pop-Opera für Groß und Klein | Schulvorstellung
+DESCRIPTION:Schulvorstellung
 URL:https://www.schauspiel.koeln/produktion/pinocchio
 END:VEVENT
 BEGIN:VEVENT
@@ -387,7 +386,7 @@ DTSTAMP:20261031T161259Z
 DTSTART:20261222T093000Z
 DTEND:20261222T113000Z
 SUMMARY:Pinocchio
-DESCRIPTION:Pop-Opera für Groß und Klein | Schulvorstellung
+DESCRIPTION:Schulvorstellung
 URL:https://www.schauspiel.koeln/produktion/pinocchio
 END:VEVENT
 BEGIN:VEVENT
@@ -405,7 +404,6 @@ DTSTAMP:20261031T161259Z
 DTSTART:20261225T160000Z
 DTEND:20261225T180000Z
 SUMMARY:Pinocchio
-DESCRIPTION:Pop-Opera für Groß und Klein
 URL:https://www.schauspiel.koeln/produktion/pinocchio
 END:VEVENT
 BEGIN:VEVENT
@@ -414,7 +412,6 @@ DTSTAMP:20261031T161259Z
 DTSTART:20261226T100000Z
 DTEND:20261226T120000Z
 SUMMARY:Pinocchio
-DESCRIPTION:Pop-Opera für Groß und Klein
 URL:https://www.schauspiel.koeln/produktion/pinocchio
 END:VEVENT
 BEGIN:VEVENT
@@ -423,7 +420,6 @@ DTSTAMP:20261031T161259Z
 DTSTART:20261226T160000Z
 DTEND:20261226T180000Z
 SUMMARY:Pinocchio
-DESCRIPTION:Pop-Opera für Groß und Klein
 URL:https://www.schauspiel.koeln/produktion/pinocchio
 END:VEVENT
 BEGIN:VEVENT
@@ -441,8 +437,7 @@ DTSTAMP:20261029T111341Z
 DTSTART:20261230T183000Z
 DTEND:20261230T201000Z
 SUMMARY:Die Deutsche Bahn AG
-DESCRIPTION:Ein tragisch komischer Bühnenessay\nDauer: 1 h 40 min\nkeine 
- Pause
+DESCRIPTION:Dauer: 1 h 40 min\nkeine Pause
 URL:https://www.schauspiel.koeln/produktion/die-deutsche-bahn-ag
 END:VEVENT
 BEGIN:VEVENT
@@ -451,8 +446,8 @@ DTSTAMP:20261029T111341Z
 DTSTART:20261231T180000Z
 DTEND:20261231T195000Z
 SUMMARY:In bester Lage
-DESCRIPTION:Eine Komödie über das Trauerspiel im Eigentum | Silvestervor
- stellung mit Sektempfang\nDauer: 1 h 50 min\nkeine Pause
+DESCRIPTION:Silvestervorstellung mit Sektempfang\nDauer: 1 h 50 min\nkeine
+  Pause
 URL:https://www.schauspiel.koeln/produktion/in-bester-lage
 END:VEVENT
 BEGIN:VEVENT
@@ -515,7 +510,6 @@ DTSTAMP:20261201T232211Z
 DTSTART:20270117T140000Z
 DTEND:20270117T160000Z
 SUMMARY:Pinocchio
-DESCRIPTION:Pop-Opera für Groß und Klein
 URL:https://www.schauspiel.koeln/produktion/pinocchio
 END:VEVENT
 BEGIN:VEVENT
@@ -524,7 +518,6 @@ DTSTAMP:20261201T232211Z
 DTSTART:20270118T093000Z
 DTEND:20270118T113000Z
 SUMMARY:Pinocchio
-DESCRIPTION:Pop-Opera für Groß und Klein
 URL:https://www.schauspiel.koeln/produktion/pinocchio
 END:VEVENT
 BEGIN:VEVENT
@@ -552,8 +545,7 @@ DTSTAMP:20261201T232211Z
 DTSTART:20270124T180000Z
 DTEND:20270124T195000Z
 SUMMARY:In bester Lage
-DESCRIPTION:Eine Komödie über das Trauerspiel im Eigentum\nDauer: 1 h 50
-  min\nkeine Pause
+DESCRIPTION:Dauer: 1 h 50 min\nkeine Pause
 URL:https://www.schauspiel.koeln/produktion/in-bester-lage
 END:VEVENT
 BEGIN:VEVENT
