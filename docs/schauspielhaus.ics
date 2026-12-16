@@ -328,7 +328,8 @@ DTSTAMP:20261029T111341Z
 DTSTART:20261216T183000Z
 DTEND:20261216T201000Z
 SUMMARY:Die Deutsche Bahn AG
-DESCRIPTION:19 Uhr Einführung\nDauer: 1 h 40 min\nkeine Pause
+DESCRIPTION:Ein tragisch komischer Bühnenessay\n19 Uhr Einführung\nDauer
+ : 1 h 40 min\nkeine Pause
 URL:https://www.schauspiel.koeln/produktion/die-deutsche-bahn-ag
 END:VEVENT
 BEGIN:VEVENT
@@ -337,8 +338,9 @@ DTSTAMP:20261031T161259Z
 DTSTART:20261218T183000Z
 DTEND:20261218T193000Z
 SUMMARY:[TANZ] Rave Lucid
-DESCRIPTION:Zusatz: Tanzgastspiel\n18.30 Uhr bewegte Einführung mit Lucia
-  Nordhoff (Anmeldung: info@tanz.koeln)\nDauer: 1 h 00 min
+DESCRIPTION:Zusatz: Tanzgastspiel\nMazelfreten\n18.30 Uhr bewegte Einführ
+ ung mit Ada Sternberg (Anmeldung: info@tanz.koeln)\nausgebucht\nDauer: 1 
+ h 00 min
 URL:https://www.schauspiel.koeln/produktion/rave-lucid
 END:VEVENT
 BEGIN:VEVENT
@@ -347,8 +349,9 @@ DTSTAMP:20261031T161259Z
 DTSTART:20261219T183000Z
 DTEND:20261219T193000Z
 SUMMARY:[TANZ] Rave Lucid
-DESCRIPTION:Zusatz: Tanzgastspiel\n18.30 Uhr bewegte Einführung mit Lucia
-  Nordhoff (Anmeldung: info@tanz.koeln)\nDauer: 1 h 00 min
+DESCRIPTION:Zusatz: Tanzgastspiel\nMazelfreten\n18.30 Uhr bewegte Einführ
+ ung mit Ada Sternberg (Anmeldung: info@tanz.koeln)\nausgebucht\nDauer: 1 
+ h 00 min
 URL:https://www.schauspiel.koeln/produktion/rave-lucid
 END:VEVENT
 BEGIN:VEVENT
@@ -357,8 +360,8 @@ DTSTAMP:20261031T161259Z
 DTSTART:20261220T100000Z
 DTEND:20261220T120000Z
 SUMMARY:Pinocchio
-DESCRIPTION:15.30 Uhr Einführung mit Tastführung (Anmeldung: diversity@s
- chauspiel.koeln)
+DESCRIPTION:Pop-Opera für Groß und Klein\n15.30 Uhr Einführung mit Tast
+ führung (Anmeldung: diversity@schauspiel.koeln)
 URL:https://www.schauspiel.koeln/produktion/pinocchio
 END:VEVENT
 BEGIN:VEVENT
@@ -367,8 +370,8 @@ DTSTAMP:20261031T161259Z
 DTSTART:20261220T160000Z
 DTEND:20261220T180000Z
 SUMMARY:Pinocchio
-DESCRIPTION:mit Audiodeskription | 15.30 Uhr Einführung mit Tastführung 
- (Anmeldung: diversity@schauspiel.koeln)
+DESCRIPTION:Pop-Opera für Groß und Klein\nmit Audiodeskription | 15.30 U
+ hr Einführung mit Tastführung (Anmeldung: diversity@schauspiel.koeln)
 URL:https://www.schauspiel.koeln/produktion/pinocchio
 END:VEVENT
 BEGIN:VEVENT
@@ -377,7 +380,7 @@ DTSTAMP:20261031T161259Z
 DTSTART:20261221T093000Z
 DTEND:20261221T113000Z
 SUMMARY:Pinocchio
-DESCRIPTION:Schulvorstellung
+DESCRIPTION:Pop-Opera für Groß und Klein\nSchulvorstellung
 URL:https://www.schauspiel.koeln/produktion/pinocchio
 END:VEVENT
 BEGIN:VEVENT
@@ -386,7 +389,7 @@ DTSTAMP:20261031T161259Z
 DTSTART:20261222T093000Z
 DTEND:20261222T113000Z
 SUMMARY:Pinocchio
-DESCRIPTION:Schulvorstellung
+DESCRIPTION:Pop-Opera für Groß und Klein\nSchulvorstellung
 URL:https://www.schauspiel.koeln/produktion/pinocchio
 END:VEVENT
 BEGIN:VEVENT
@@ -404,6 +407,7 @@ DTSTAMP:20261031T161259Z
 DTSTART:20261225T160000Z
 DTEND:20261225T180000Z
 SUMMARY:Pinocchio
+DESCRIPTION:Pop-Opera für Groß und Klein
 URL:https://www.schauspiel.koeln/produktion/pinocchio
 END:VEVENT
 BEGIN:VEVENT
@@ -412,6 +416,7 @@ DTSTAMP:20261031T161259Z
 DTSTART:20261226T100000Z
 DTEND:20261226T120000Z
 SUMMARY:Pinocchio
+DESCRIPTION:Pop-Opera für Groß und Klein
 URL:https://www.schauspiel.koeln/produktion/pinocchio
 END:VEVENT
 BEGIN:VEVENT
@@ -420,6 +425,7 @@ DTSTAMP:20261031T161259Z
 DTSTART:20261226T160000Z
 DTEND:20261226T180000Z
 SUMMARY:Pinocchio
+DESCRIPTION:Pop-Opera für Groß und Klein
 URL:https://www.schauspiel.koeln/produktion/pinocchio
 END:VEVENT
 BEGIN:VEVENT
@@ -437,7 +443,8 @@ DTSTAMP:20261029T111341Z
 DTSTART:20261230T183000Z
 DTEND:20261230T201000Z
 SUMMARY:Die Deutsche Bahn AG
-DESCRIPTION:Dauer: 1 h 40 min\nkeine Pause
+DESCRIPTION:Ein tragisch komischer Bühnenessay\nDauer: 1 h 40 min\nkeine 
+ Pause
 URL:https://www.schauspiel.koeln/produktion/die-deutsche-bahn-ag
 END:VEVENT
 BEGIN:VEVENT
@@ -446,8 +453,8 @@ DTSTAMP:20261029T111341Z
 DTSTART:20261231T180000Z
 DTEND:20261231T195000Z
 SUMMARY:In bester Lage
-DESCRIPTION:Silvestervorstellung mit Sektempfang\nDauer: 1 h 50 min\nkeine
-  Pause
+DESCRIPTION:Eine Komödie über das Trauerspiel im Eigentum\nSilvestervors
+ tellung mit Sektempfang\nDauer: 1 h 50 min\nkeine Pause
 URL:https://www.schauspiel.koeln/produktion/in-bester-lage
 END:VEVENT
 BEGIN:VEVENT
@@ -465,7 +472,8 @@ DTSTAMP:20261201T232211Z
 DTSTART:20270103T170000Z
 DTEND:20270103T184000Z
 SUMMARY:Die Deutsche Bahn AG
-DESCRIPTION:17.30 Uhr Einführung\nDauer: 1 h 40 min\nkeine Pause
+DESCRIPTION:Ein tragisch komischer Bühnenessay\n17.30 Uhr Einführung\nDa
+ uer: 1 h 40 min\nkeine Pause
 URL:https://www.schauspiel.koeln/produktion/die-deutsche-bahn-ag
 END:VEVENT
 BEGIN:VEVENT
@@ -483,7 +491,8 @@ DTSTAMP:20261201T232211Z
 DTSTART:20270114T183000Z
 DTEND:20270114T202000Z
 SUMMARY:In bester Lage
-DESCRIPTION:19 Uhr Einführung\nDauer: 1 h 50 min\nkeine Pause
+DESCRIPTION:Eine Komödie über das Trauerspiel im Eigentum\n19 Uhr Einfü
+ hrung\nDauer: 1 h 50 min\nkeine Pause
 URL:https://www.schauspiel.koeln/produktion/in-bester-lage
 END:VEVENT
 BEGIN:VEVENT
@@ -510,6 +519,7 @@ DTSTAMP:20261201T232211Z
 DTSTART:20270117T140000Z
 DTEND:20270117T160000Z
 SUMMARY:Pinocchio
+DESCRIPTION:Pop-Opera für Groß und Klein
 URL:https://www.schauspiel.koeln/produktion/pinocchio
 END:VEVENT
 BEGIN:VEVENT
@@ -518,6 +528,7 @@ DTSTAMP:20261201T232211Z
 DTSTART:20270118T093000Z
 DTEND:20270118T113000Z
 SUMMARY:Pinocchio
+DESCRIPTION:Pop-Opera für Groß und Klein\nSchulvorstellung
 URL:https://www.schauspiel.koeln/produktion/pinocchio
 END:VEVENT
 BEGIN:VEVENT
@@ -545,7 +556,8 @@ DTSTAMP:20261201T232211Z
 DTSTART:20270124T180000Z
 DTEND:20270124T195000Z
 SUMMARY:In bester Lage
-DESCRIPTION:Dauer: 1 h 50 min\nkeine Pause
+DESCRIPTION:Eine Komödie über das Trauerspiel im Eigentum\nDauer: 1 h 50
+  min\nkeine Pause
 URL:https://www.schauspiel.koeln/produktion/in-bester-lage
 END:VEVENT
 BEGIN:VEVENT
@@ -563,7 +575,8 @@ DTSTAMP:20261201T232211Z
 DTSTART:20270130T183000Z
 DTEND:20270130T201000Z
 SUMMARY:Die Deutsche Bahn AG
-DESCRIPTION:Dauer: 1 h 40 min\nkeine Pause
+DESCRIPTION:Ein tragisch komischer Bühnenessay\nDauer: 1 h 40 min\nkeine 
+ Pause
 URL:https://www.schauspiel.koeln/produktion/die-deutsche-bahn-ag
 END:VEVENT
 BEGIN:VEVENT
@@ -582,7 +595,8 @@ DTSTAMP:20261029T111341Z
 DTSTART:20270212T183000Z
 DTEND:20270212T202100Z
 SUMMARY:[TANZ] Sleepless\, Shut Your Eyes And See\, SAABA
-DESCRIPTION:Zusatz: Tanzgastspiel\nDauer: 1 h 51 min\nmit Pause
+DESCRIPTION:Zusatz: Tanzgastspiel\nNederlands Dans Theater - NDT 2\nausgeb
+ ucht\nDauer: 1 h 51 min\nmit Pause
 URL:https://www.schauspiel.koeln/produktion/sleepless-shut-your-eyes-and-s
  ee-saaba
 END:VEVENT
@@ -592,7 +606,8 @@ DTSTAMP:20261029T111341Z
 DTSTART:20270213T183000Z
 DTEND:20270213T202100Z
 SUMMARY:[TANZ] Sleepless\, Shut Your Eyes And See\, SAABA
-DESCRIPTION:Zusatz: Tanzgastspiel\nDauer: 1 h 51 min\nmit Pause
+DESCRIPTION:Zusatz: Tanzgastspiel\nNederlands Dans Theater - NDT 2\nausgeb
+ ucht\nDauer: 1 h 51 min\nmit Pause
 URL:https://www.schauspiel.koeln/produktion/sleepless-shut-your-eyes-and-s
  ee-saaba
 END:VEVENT
@@ -638,7 +653,8 @@ DTSTAMP:20261020T094528Z
 DTSTART:20270520T173000Z
 DTEND:20270520T194500Z
 SUMMARY:[TANZ] Hammer
-DESCRIPTION:Zusatz: Tanzgastspiel\nDauer: 2 h 15 min\nmit Pause
+DESCRIPTION:Zusatz: Tanzgastspiel\nGöteborgOperans Danskompani\nausgebuch
+ t\nDauer: 2 h 15 min\nmit Pause
 URL:https://www.schauspiel.koeln/produktion/hammer
 END:VEVENT
 BEGIN:VEVENT
@@ -647,7 +663,8 @@ DTSTAMP:20261020T094528Z
 DTSTART:20270521T173000Z
 DTEND:20270521T194500Z
 SUMMARY:[TANZ] Hammer
-DESCRIPTION:Zusatz: Tanzgastspiel\nDauer: 2 h 15 min\nmit Pause
+DESCRIPTION:Zusatz: Tanzgastspiel\nGöteborgOperans Danskompani\nausgebuch
+ t\nDauer: 2 h 15 min\nmit Pause
 URL:https://www.schauspiel.koeln/produktion/hammer
 END:VEVENT
 BEGIN:VEVENT
@@ -674,7 +691,8 @@ DTSTAMP:20261020T094528Z
 DTSTART:20270616T173000Z
 DTEND:20270616T193000Z
 SUMMARY:[TANZ] Blimund
-DESCRIPTION:Zusatz: Tanzgastspiel
+DESCRIPTION:Zusatz: Tanzgastspiel\nKooproduktion Tanz Köln mit der Volksb
+ ühne Berlin
 URL:https://www.schauspiel.koeln/produktion/blimund
 END:VEVENT
 BEGIN:VEVENT
@@ -683,7 +701,8 @@ DTSTAMP:20261020T094528Z
 DTSTART:20270617T173000Z
 DTEND:20270617T193000Z
 SUMMARY:[TANZ] Blimund
-DESCRIPTION:Zusatz: Tanzgastspiel
+DESCRIPTION:Zusatz: Tanzgastspiel\nKooproduktion Tanz Köln mit der Volksb
+ ühne Berlin
 URL:https://www.schauspiel.koeln/produktion/blimund
 END:VEVENT
 BEGIN:VEVENT
@@ -692,7 +711,8 @@ DTSTAMP:20261020T094528Z
 DTSTART:20270618T173000Z
 DTEND:20270618T193000Z
 SUMMARY:[TANZ] Blimund
-DESCRIPTION:Zusatz: Tanzgastspiel
+DESCRIPTION:Zusatz: Tanzgastspiel\nKooproduktion Tanz Köln mit der Volksb
+ ühne Berlin
 URL:https://www.schauspiel.koeln/produktion/blimund
 END:VEVENT
 BEGIN:VEVENT
@@ -701,7 +721,8 @@ DTSTAMP:20261020T094528Z
 DTSTART:20270717T173000Z
 DTEND:20270717T193000Z
 SUMMARY:[TANZ] Icon/Icons
-DESCRIPTION:Zusatz: Tanzgastspiel
+DESCRIPTION:Zusatz: Tanzgastspiel\nGauthier Dance//Theaterhaus Stuttgart\n
+ ausgebucht
 URL:https://www.schauspiel.koeln/produktion/iconicons
 END:VEVENT
 BEGIN:VEVENT
@@ -710,7 +731,8 @@ DTSTAMP:20261020T094528Z
 DTSTART:20270718T160000Z
 DTEND:20270718T180000Z
 SUMMARY:[TANZ] Icon/Icons
-DESCRIPTION:Zusatz: Tanzgastspiel
+DESCRIPTION:Zusatz: Tanzgastspiel\nGauthier Dance//Theaterhaus Stuttgart\n
+ ausgebucht
 URL:https://www.schauspiel.koeln/produktion/iconicons
 END:VEVENT
 BEGIN:VEVENT
