@@ -353,16 +353,6 @@ DESCRIPTION:Zusatz: Tanzgastspiel\nMazelfreten\n18.30 Uhr bewegte Einführ
 URL:https://www.schauspiel.koeln/produktion/rave-lucid
 END:VEVENT
 BEGIN:VEVENT
-UID:9fdc46a9af1a46c7639a51ced14d61db924164f6@schauspiel-koeln-ical
-DTSTAMP:20261031T161259Z
-DTSTART:20261220T100000Z
-DTEND:20261220T120000Z
-SUMMARY:Pinocchio
-DESCRIPTION:Pop-Opera für Groß und Klein\n15.30 Uhr Einführung mit Tast
- führung (Anmeldung: diversity@schauspiel.koeln)
-URL:https://www.schauspiel.koeln/produktion/pinocchio
-END:VEVENT
-BEGIN:VEVENT
 UID:37008bf28795f1d7f1b04d3db1100c0ba9ae4b18@schauspiel-koeln-ical
 DTSTAMP:20261031T161259Z
 DTSTART:20261220T160000Z

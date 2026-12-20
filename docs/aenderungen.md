@@ -2,6 +2,12 @@
 
 Neueste Einträge stehen oben.
 
+## 20.12.2026 – 0 neu, 1 nicht mehr enthalten, 0 geändert
+
+**Nicht mehr enthalten (abgesagt oder verschoben)**
+
+- [Pinocchio](https://www.schauspiel.koeln/produktion/pinocchio): So 20.12.2026, 11:00 Uhr
+
 ## 12.12.2026 – 0 neu, 1 nicht mehr enthalten, 0 geändert
 
 **Nicht mehr enthalten (abgesagt oder verschoben)**
