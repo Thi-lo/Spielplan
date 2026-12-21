@@ -2,6 +2,12 @@
 
 Neueste Einträge stehen oben.
 
+## 21.12.2026 – 1 neu, 0 nicht mehr enthalten, 0 geändert
+
+**Neu**
+
+- [\[WA\] Die Orestie](https://www.schauspiel.koeln/produktion/die-orestie): Do 11.03.2027, 19:30 Uhr
+
 ## 20.12.2026 – 0 neu, 1 nicht mehr enthalten, 0 geändert
 
 **Nicht mehr enthalten (abgesagt oder verschoben)**

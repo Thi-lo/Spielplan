@@ -602,6 +602,16 @@ URL:https://www.schauspiel.koeln/produktion/sleepless-shut-your-eyes-and-s
  ee-saaba
 END:VEVENT
 BEGIN:VEVENT
+UID:84c3c35e7fafde402f9b7626ab8198df2ab6e015@schauspiel-koeln-ical
+DTSTAMP:20261221T123029Z
+DTSTART:20270311T183000Z
+DTEND:20270311T204500Z
+SUMMARY:[WA] Die Orestie
+DESCRIPTION:Zusatz: Wiederaufnahme\nwith English surtitles\nDauer: 2 h 15 
+ min\nkeine Pause
+URL:https://www.schauspiel.koeln/produktion/die-orestie
+END:VEVENT
+BEGIN:VEVENT
 UID:cfd9f0ec93c0bfd1edd60f053f0118fe1616281f@schauspiel-koeln-ical
 DTSTAMP:20261020T094528Z
 DTSTART:20270415T173000Z
