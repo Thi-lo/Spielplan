@@ -372,15 +372,6 @@ DESCRIPTION:Pop-Opera für Groß und Klein\nSchulvorstellung
 URL:https://www.schauspiel.koeln/produktion/pinocchio
 END:VEVENT
 BEGIN:VEVENT
-UID:dad28f01f9ef99aa715cb1983a53259aa89d47f0@schauspiel-koeln-ical
-DTSTAMP:20261031T161259Z
-DTSTART:20261222T093000Z
-DTEND:20261222T113000Z
-SUMMARY:Pinocchio
-DESCRIPTION:Pop-Opera für Groß und Klein\nSchulvorstellung
-URL:https://www.schauspiel.koeln/produktion/pinocchio
-END:VEVENT
-BEGIN:VEVENT
 UID:7d3206ab2e2bd8bfb8558b6832c2db7535e6c45c@schauspiel-koeln-ical
 DTSTAMP:20261029T111341Z
 DTSTART:20261223T183000Z
